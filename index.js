@@ -285,10 +285,10 @@ async function getItems() {
     }
 
     // UNCOMMENT TO EXECUTE
-    for (let i = 0; i < chunks.length; i++) {
-      await db.transactWrite({ TransactItems: chunks[i] }).promise();
-      console.log(`Batch ${i + 1}/${chunks.length} updated successfully`);
-    }
+    // for (let i = 0; i < chunks.length; i++) {
+    //   await db.transactWrite({ TransactItems: chunks[i] }).promise();
+    //   console.log(`Batch ${i + 1}/${chunks.length} updated successfully`);
+    // }
 
     console.log('Data updated successfully in DynamoDB');
   } catch (error) {
